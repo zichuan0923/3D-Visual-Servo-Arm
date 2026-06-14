@@ -1,6 +1,6 @@
-# 三维视觉伺服机械臂
+# 基于A130 6自由度STM32机械臂及YOLOv8的手在眼外的视觉抓取系统
 
-A130 六自由度机械臂 | YOLOv8 视觉抓取 + 4点手眼标定 + STM32底层控制 | Eye-to-Hand Visual Servoing
+基于 WHEELTEC A130 六自由度机械臂的 Eye-to-Hand 固定相机视觉伺服抓取系统。YOLOv8 目标检测 + 4 点 Homography 手眼标定 + STM32F103 串口舵机控制。
 
 ## 项目简介
 
