@@ -1,0 +1,13 @@
+# ========================
+# 视觉伺服抓取系统 - 环境依赖
+# 安装: pip install -r requirements.txt
+# ========================
+
+opencv-python>=4.5.0
+numpy>=1.21.0
+pyserial>=3.5
+ultralytics>=8.0.0
+torch>=1.13.0
+torchvision>=0.14.0
+pyyaml>=6.0
+matplotlib>=3.5.0
